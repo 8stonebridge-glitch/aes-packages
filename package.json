@@ -1,0 +1,17 @@
+{
+  "name": "aes-packages",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "typecheck": "tsc --build packages/*/tsconfig.json",
+    "clean": "rm -rf packages/*/dist"
+  }
+}
